@@ -51,9 +51,21 @@ export function Footer() {
           </nav>
 
           {/* Copyright */}
-          <p className="text-xs text-background/40">
-            © {currentYear} Sendero de Luz. Todos los derechos reservados.
-          </p>
+<p className="text-xs text-background/40">
+  © {currentYear} Sendero de Luz. Todos los derechos reservados.
+</p>
+
+<p className="text-xs text-background/40 mt-2">
+  Diseño y desarrollo web por{" "}
+  <a
+    href="https://jmcreative.com.ar/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="underline hover:text-background/70 transition-colors"
+  >
+    JM Creative
+  </a>
+</p>
         </div>
       </div>
     </footer>
